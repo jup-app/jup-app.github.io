@@ -1,0 +1,24 @@
+# Jup App — Swap on Solana with Jupiter Reference
+
+> Swap SOL, USDC and SPL tokens on Solana through Jupiter — the leading swap aggregator that routes across Solana DEXs for best execution. Independent, not affiliated with Jupiter.
+
+## Key Facts
+- Jupiter: a swap aggregator on Solana that routes/splits orders across many DEXs and AMMs (Raydium, Orca, etc.) for best output
+- Network: Solana — high-throughput layer 1; fees paid in SOL, very low
+- Custody: non-custodial — connect a Solana wallet (Phantom, Solflare, Backpack); it signs; settlement via on-chain programs
+- Costs: Solana network fee (SOL) + optional priority fee + routed DEX/pool fee + price impact; new SPL token accounts need a small SOL rent
+- Tokens: SPL tokens; select by mint address, not ticker alone
+- Independent resource — NOT affiliated with or endorsed by Jupiter
+
+## Internal Sections & App Navigation
+- [What is Jup App?](#what)
+- [How swapping works](#how)
+- [Solana & Jupiter routing](#network)
+- [Tokens & pairs](#tokens)
+- [Fees & network cost](#fees)
+- [Is it safe?](#safety)
+- [FAQ](#faq)
+- [Open Jup App](dashboard/index.html)
+
+## Disclaimer
+Independent page. Not affiliated with or endorsed by Jupiter. Not financial advice.

@@ -1,0 +1,12 @@
+{
+  "name": "Jup App",
+  "short_name": "Jup App",
+  "description": "Swap SOL, USDC and SPL tokens on Solana through the Jupiter aggregator for best execution. Not affiliated with Jupiter.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "lang": "en",
+  "background_color": "#0a0e14",
+  "theme_color": "#0a0e14",
+  "icons": [{ "src": "jup.png", "sizes": "any", "type": "image/png", "purpose": "any" }]
+}
